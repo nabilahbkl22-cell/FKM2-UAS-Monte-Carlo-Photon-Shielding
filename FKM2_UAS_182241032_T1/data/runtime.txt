@@ -1,0 +1,2 @@
+Mode: quick
+Total waktu eksekusi: 2.500 detik

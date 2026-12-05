@@ -1,0 +1,14 @@
+AUDIT KODE — LAMPIRAN 3
+1. Parameter MU, P_H, P_TARGET, SEED, dan MU_PROPOSAL diambil dari params.py.
+2. Seed utama 32 diturunkan menjadi child seeds deterministik via SeedSequence.spawn.
+3. Jarak bebas fisik mengikuti distribusi eksponensial dengan mean 1/MU.
+4. Transmisi terjadi jika jarak bebas pertama >= L.
+5. Pada interaksi, peluang balik=P_H dan peluang absorpsi=1-P_H.
+6. Tidak ada hamburan maju dalam model ini; karena itu P(L)=exp(-MU*L).
+7. Importance sampling memakai rasio densitas lengkap termasuk faktor MU/MU_PROPOSAL.
+8. Standard error analog memakai galat Bernoulli; IS memakai simpangan baku bobot/sqrt(N).
+9. Grafik dibuat terpisah oleh plot.py dan hanya membaca file pada folder data/.
+10. Reproduksibilitas numerik bergantung pada versi pustaka dan lingkungan eksekusi.
+MU=0.132 cm^-1; P_H=0.2; P_absorption=0.8.
+P_TARGET=0.0001; L*_analytic=69.77530585 cm.
+Catatan: P_H tidak memengaruhi transmisi pada model 1D tanpa kanal hamburan maju.

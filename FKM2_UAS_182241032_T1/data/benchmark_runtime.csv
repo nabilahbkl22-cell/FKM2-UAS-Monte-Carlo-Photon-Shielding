@@ -1,0 +1,3 @@
+method,N,runtime_seconds,p_hat
+naive_loop,100000,0.10604759999841917,8e-05
+vectorized_analog,100000,0.0018421000058879144,8e-05

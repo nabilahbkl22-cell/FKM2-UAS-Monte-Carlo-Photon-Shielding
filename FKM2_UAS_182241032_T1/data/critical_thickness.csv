@@ -1,0 +1,2 @@
+P_target,L_analytic_cm,L_numeric_is_cm,MU_cm_inv,P_H,note
+0.0001,69.7753058483044,69.44424386220194,0.132,0.2,Interpolasi grid IS; gunakan L analitik sebagai nilai acuan.
